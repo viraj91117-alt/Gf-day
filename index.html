@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Someone Special ❤️</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(
+        135deg,
+        #ff416c,
+        #ff4b8b,
+        #8e44ad
+    );
+    background-size:300% 300%;
+    animation:bg 8s ease infinite;
+    overflow:hidden;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+
+/* FLOATING HEARTS */
+
+.heart{
+    position:fixed;
+    bottom:-40px;
+    font-size:25px;
+    animation:up 7s linear infinite;
+    opacity:.7;
+    pointer-events:none;
+}
+
+.h1{
+    left:8%;
+}
+
+.h2{
+    left:28%;
+    animation-delay:2s;
+}
+
+.h3{
+    left:70%;
+    animation-delay:1s;
+}
+
+.h4{
+    left:90%;
+    animation-delay:3s;
+}
+
+@keyframes up{
+
+    0%{
+        bottom:-40px;
+        transform:translateX(0) rotate(0);
+    }
+
+    100%{
+        bottom:110%;
+        transform:translateX(40px) rotate(20deg);
+    }
+
+}
+
+
+/* CARD */
+
+.card{
+
+    position:relative;
+    z-index:5;
+
+    width:90%;
+    max-width:430px;
+
+    background:rgba(255,255,255,.96);
+
+    padding:35px 25px;
+
+    border-radius:32px;
+
+    text-align:center;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.3);
+
+    animation:appear .7s ease;
+
+}
+
+@keyframes appear{
+
+    from{
+        opacity:0;
+        transform:
+            translateY(25px)
+            scale(.95);
+    }
+
+    to{
+        opacity:1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* ICON */
+
+.icon{
+
+    width:85px;
+    height:85px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#fff0f4;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:45px;
+
+    box-shadow:
+        0 10px 30px #ff477533;
+
+    animation:beat 1.3s infinite;
+
+}
+
+@keyframes beat{
+
+    50%{
+        transform:scale(1.1);
+    }
+
+}
+
+
+/* TEXT */
+
+h1{
+
+    color:#ed3564;
+
+    font-size:29px;
+
+    margin:
+        20px 0 8px;
+
+}
+
+.sub{
+
+    color:#999;
+
+    font-size:14px;
+
+}
+
+.text{
+
+    color:#555;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    margin-top:22px;
+
+}
+
+.line{
+
+    margin:22px 0;
+
+    padding:15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f4,
+            #fff7fa
+        );
+
+    border-left:
+        4px solid #ed3564;
+
+    border-radius:12px;
+
+    color:#ed3564;
+
+    font-size:16px;
+
+    font-style:italic;
+
+    line-height:1.5;
+
+}
+
+.question{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    margin-top:22px;
+
+    color:#222;
+
+}
+
+
+/* BUTTONS */
+
+.buttons{
+
+    margin-top:25px;
+
+}
+
+button{
+
+    border:0;
+
+    padding:
+        15px 25px;
+
+    margin:7px;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.yes{
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3565,
+            #ff7095
+        );
+
+    color:white;
+
+    box-shadow:
+        0 10px 25px #ff356555;
+
+}
+
+.yes:hover{
+
+    transform:
+        translateY(-3px)
+        scale(1.05);
+
+}
+
+.no{
+
+    background:#eee;
+
+    color:#555;
+
+}
+
+
+/* PAGES */
+
+.page{
+
+    display:none;
+
+}
+
+.active{
+
+    display:block;
+
+}
+
+.small{
+
+    margin-top:20px;
+
+    color:#aaa;
+
+    font-size:12px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- FLOATING HEARTS -->
+
+<div class="heart h1">❤️</div>
+
+<div class="heart h2">💗</div>
+
+<div class="heart h3">❤️</div>
+
+<div class="heart h4">💖</div>
+
+
+<div class="card">
+
+
+<!-- ========================= -->
+<!-- FIRST PAGE -->
+<!-- ========================= -->
+
+<div id="p1" class="page active">
+
+
+<div class="icon">
+
+❤️
+
+</div>
+
+
+<h1>
+
+Happy Girlfriend's Day 😌❤️
+
+</h1>
+
+
+<div class="sub">
+
+Warning: Ye website thodi dangerous hai... 👀
+
+</div>
+
+
+<div class="text">
+
+They say the best things in life happen unexpectedly...
+
+<br><br>
+
+Aur mujhe bilkul unexpected tarike se ek aisi ladki mili
+jo bina kuch kiye bhi mera mood theek kar deti hai. 😂❤️
+
+</div>
+
+
+<div class="line">
+
+Are you WiFi? 📶
+
+Because I'm really feeling a connection between us...
+
+<br>
+
+Bas password abhi tak nahi mila. 😭😂
+
+</div>
+
+
+<div class="line">
+
+I was going to make a cute pickup line...
+
+<br>
+
+But tumhe dekh ke mera brain hi
+
+<b>"404 Not Found"</b>
+
+ho gaya. 🤦‍♂️😂
+
+</div>
+
+
+<div class="question">
+
+Toh madam...
+
+ek important sawaal hai. 👀
+
+<br><br>
+
+Will you be my girlfriend? ❤️
+
+</div>
+
+
+<div class="buttons">
+
+
+<button
+class="yes"
+onclick="showFinal()">
+
+YES ❤️
+
+</button>
+
+
+<button
+class="no"
+id="no"
+onclick="moveNo()">
+
+NO 😭
+
+</button>
+
+
+</div>
+
+
+<div class="small">
+
+Please think carefully...
+
+mera ego involved hai. 😂
+
+</div>
+
+
+</div>
+
+
+
+<!-- ========================= -->
+<!-- FINAL PAGE -->
+<!-- ========================= -->
+
+<div id="p3" class="page">
+
+
+<div class="icon">
+
+😂
+
+</div>
+
+
+<h1>
+
+Kaisa laga mera mazak? 😂❤️
+
+</h1>
+
+
+<div class="sub">
+
+Congratulations! Aap successfully prank ho chuke ho. 🎉
+
+</div>
+
+
+<div class="text">
+
+Aapne YES dabaya... 😭😂
+
+<br><br>
+
+Itni jaldi maan gayi?
+
+Mujhe laga tha thoda attitude toh dikhaogi. 😭🤣
+
+</div>
+
+
+<div class="line">
+
+Sach batao...
+
+ek second ke liye toh tumne socha hoga:
+
+<br><br>
+
+<b>
+
+"Areee ye kya ho raha hai?!" 😂😂
+
+</b>
+
+</div>
+
+
+<div class="line">
+
+Waise mazak tha... 😌
+
+<br><br>
+
+Lekin agar tum serious ho toh
+
+main bhi serious ho sakta hoon. 👀❤️
+
+</div>
+
+
+<div class="question">
+
+Ab smile toh aa gayi na? 😏❤️
+
+</div>
+
+
+<div class="small">
+
+P.S. Screenshot leke mujhe blackmail mat karna. 😂
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+/* YES BUTTON */
+
+function showFinal(){
+
+    document
+        .getElementById("p1")
+        .classList
+        .remove("active");
+
+    document
+        .getElementById("p3")
+        .classList
+        .add("active");
+
+    celebrate();
+
+}
+
+
+/* NO BUTTON */
+
+function moveNo(){
+
+    var button =
+        document.getElementById("no");
+
+    button.innerHTML =
+        "Are you sure? 😭";
+
+    var x =
+        Math.random()*180-90;
+
+    var y =
+        Math.random()*100-50;
+
+    button.style.transform =
+        "translate("+x+"px,"+y+"px)";
+
+}
+
+
+/* CELEBRATION */
+
+function celebrate(){
+
+    for(
+        var i=0;
+        i<30;
+        i++
+    ){
+
+        var heart =
+            document.createElement("div");
+
+        var emojis = [
+            "❤️",
+            "😂",
+            "💗",
+            "🎉",
+            "😍"
+        ];
+
+        heart.innerHTML =
+            emojis[
+                Math.floor(
+                    Math.random()*emojis.length
+                )
+            ];
+
+        heart.style.position =
+            "fixed";
+
+        heart.style.left =
+            Math.random()*100+"vw";
+
+        heart.style.bottom =
+            "-30px";
+
+        heart.style.fontSize =
+            (20+Math.random()*25)+"px";
+
+        heart.style.transition =
+            "transform 4s linear, opacity 4s";
+
+        heart.style.pointerEvents =
+            "none";
+
+        document.body.appendChild(
+            heart
+        );
+
+
+        setTimeout(
+
+            function(element){
+
+                return function(){
+
+                    element.style.transform =
+                        "translateY(-100vh) rotate(360deg)";
+
+                    element.style.opacity =
+                        "0";
+
+                }
+
+            }(heart),
+
+            100
+
+        );
+
+
+        setTimeout(
+
+            function(element){
+
+                return function(){
+
+                    element.remove();
+
+                }
+
+            }(heart),
+
+            4500
+
+        );
+
+    }
+
+}
+
+</script>
+
+
+</body>
+</html>
